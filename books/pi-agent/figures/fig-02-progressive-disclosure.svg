@@ -1,60 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" font-family="system-ui, 'Segoe UI', 'Microsoft YaHei', sans-serif">
-  <title>渐进式披露：木牌清单、按需取用、用完挂回</title>
-  <desc>木匠先看门口木牌上的清单，按需从挂钩取下工具，用完挂回去；八仙桌台面全程只留给木料，说明书不占台面。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="system-ui, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <title>渐进式披露：看木牌、按需取、用完挂回、台面留活</title>
+  <desc>四个步骤：木匠先看门口木牌上的清单，按需从挂钩取下工具，用完挂回去，八仙桌台面全程只留给木料。</desc>
 
   <defs>
-    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
-      <path d="M0,0 L7,3 L0,6 Z" fill="#7a5b3a"/>
+    <linearGradient id="woodTop2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dba668"/>
+      <stop offset="1" stop-color="#c98d55"/>
+    </linearGradient>
+    <filter id="soft2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#7a5636" flood-opacity="0.25"/>
+    </filter>
+    <marker id="arr2" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#a9784f"/>
     </marker>
   </defs>
 
-  <!-- 步骤一：看木牌 -->
-  <rect x="20" y="60" width="140" height="110" rx="8" fill="#fdf6ee" stroke="#c9b48a" stroke-width="2"/>
-  <text x="90" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#7a5b3a">一 · 看木牌</text>
-  <rect x="50" y="98" width="80" height="56" rx="3" fill="#fffdf6" stroke="#b8a888" stroke-width="1.5"/>
-  <line x1="60" y1="110" x2="120" y2="110" stroke="#c9b48a" stroke-width="2"/>
-  <line x1="60" y1="122" x2="120" y2="122" stroke="#c9b48a" stroke-width="2"/>
-  <line x1="60" y1="134" x2="100" y2="134" stroke="#c9b48a" stroke-width="2"/>
-  <text x="90" y="185" text-anchor="middle" font-size="11.5" fill="#5b4633">清单写在门口</text>
-
-  <line x1="165" y1="115" x2="205" y2="115" stroke="#7a5b3a" stroke-width="2" marker-end="url(#arr)"/>
-
-  <!-- 步骤二：按需取 -->
-  <rect x="210" y="60" width="140" height="110" rx="8" fill="#fdf6ee" stroke="#c9b48a" stroke-width="2"/>
-  <text x="280" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#7a5b3a">二 · 按需取</text>
-  <g stroke="#7a5b3a" stroke-width="2" fill="none">
-    <path d="M 240 100 q 8 0 8 8" />
-    <path d="M 240 118 q 8 0 8 8" />
-    <path d="M 240 136 q 8 0 8 8" />
+  <!-- ===== 卡片 1：看木牌 ===== -->
+  <rect x="14" y="56" width="148" height="146" rx="12" fill="#faf3e8" stroke="#e0cdb4" stroke-width="1.5"/>
+  <circle cx="14" cy="56" r="15" fill="#a9784f"/>
+  <text x="14" y="61.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+  <text x="88" y="88" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7a5636">看木牌</text>
+  <!-- 木牌 -->
+  <g filter="url(#soft2)">
+    <rect x="58" y="100" width="60" height="50" rx="4" fill="#fffdf6" stroke="#cbbfa4" stroke-width="1.5"/>
+    <circle cx="88" cy="106" r="3" fill="#c05b4d"/>
+    <line x1="66" y1="116" x2="110" y2="116" stroke="#cbbfa4" stroke-width="2"/>
+    <line x1="66" y1="126" x2="110" y2="126" stroke="#cbbfa4" stroke-width="2"/>
+    <line x1="66" y1="136" x2="98" y2="136" stroke="#cbbfa4" stroke-width="2"/>
   </g>
-  <rect x="248" y="104" width="26" height="10" rx="2" fill="#7da87b" stroke="#41663f" stroke-width="1"/>
-  <rect x="248" y="122" width="26" height="10" rx="2" fill="#e8e0d2" stroke="#b8a888" stroke-width="1"/>
-  <rect x="248" y="140" width="26" height="10" rx="2" fill="#e8e0d2" stroke="#b8a888" stroke-width="1"/>
-  <path d="M 280 108 l 30 -8" stroke="#b03a2e" stroke-width="2" marker-end="url(#arr)"/>
-  <text x="280" y="185" text-anchor="middle" font-size="11.5" fill="#5b4633">要用哪件取哪件</text>
+  <text x="88" y="188" text-anchor="middle" font-size="11" fill="#8a7358">清单写在门口</text>
 
-  <line x1="355" y1="115" x2="395" y2="115" stroke="#7a5b3a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- 箭头 1 -->
+  <line x1="166" y1="128" x2="196" y2="128" stroke="#a9784f" stroke-width="3" marker-end="url(#arr2)" stroke-linecap="round"/>
 
-  <!-- 步骤三：用完挂回 -->
-  <rect x="400" y="60" width="140" height="110" rx="8" fill="#fdf6ee" stroke="#c9b48a" stroke-width="2"/>
-  <text x="470" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#7a5b3a">三 · 用完挂回</text>
-  <rect x="430" y="102" width="26" height="10" rx="2" fill="#e8e0d2" stroke="#b8a888" stroke-width="1"/>
-  <path d="M 466 106 l 34 0" stroke="#41663f" stroke-width="2" marker-end="url(#arr)"/>
-  <g stroke="#7a5b3a" stroke-width="2" fill="none">
-    <path d="M 502 100 q 8 0 8 8" />
+  <!-- ===== 卡片 2：按需取 ===== -->
+  <rect x="200" y="56" width="148" height="146" rx="12" fill="#faf3e8" stroke="#e0cdb4" stroke-width="1.5"/>
+  <circle cx="200" cy="56" r="15" fill="#a9784f"/>
+  <text x="200" y="61.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+  <text x="274" y="88" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7a5636">按需取</text>
+  <!-- 挂钩排：两件在，一件被取走 -->
+  <g stroke="#8a7358" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 218 104 h 10 q 5 0 5 5"/>
+    <path d="M 218 126 h 10 q 5 0 5 5"/>
+    <path d="M 218 148 h 10 q 5 0 5 5"/>
   </g>
-  <rect x="500" y="104" width="26" height="10" rx="2" fill="#7da87b" stroke="#41663f" stroke-width="1"/>
-  <text x="470" y="185" text-anchor="middle" font-size="11.5" fill="#5b4633">挂钩不留说明书</text>
+  <rect x="234" y="102" width="30" height="12" rx="4" fill="#e8e0d2" stroke="#cbbfa4" stroke-width="1.2"/>
+  <!-- 被取走的那件：虚线空位 + 向右飞出 -->
+  <rect x="234" y="124" width="30" height="12" rx="4" fill="none" stroke="#b8a888" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M 268 130 C 288 130 292 118 306 114" stroke="#c05b4d" stroke-width="2" fill="none" marker-end="url(#arr2)"/>
+  <rect x="308" y="106" width="30" height="12" rx="4" fill="#6d9e6a" stroke="#41663f" stroke-width="1.2"/>
+  <rect x="234" y="146" width="30" height="12" rx="4" fill="#e8e0d2" stroke="#cbbfa4" stroke-width="1.2"/>
+  <text x="274" y="188" text-anchor="middle" font-size="11" fill="#8a7358">要用哪件取哪件</text>
 
-  <line x1="545" y1="115" x2="585" y2="115" stroke="#7a5b3a" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- 箭头 2 -->
+  <line x1="352" y1="128" x2="382" y2="128" stroke="#a9784f" stroke-width="3" marker-end="url(#arr2)" stroke-linecap="round"/>
 
-  <!-- 步骤四：台面留给木料 -->
-  <rect x="590" y="60" width="70" height="110" rx="8" fill="#f2f9f1" stroke="#7da87b" stroke-width="2"/>
-  <text x="625" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#41663f">台面</text>
-  <rect x="602" y="108" width="46" height="12" rx="2" fill="#c98850" stroke="#7a5b3a" stroke-width="1"/>
-  <rect x="606" y="124" width="38" height="12" rx="2" fill="#c98850" stroke="#7a5b3a" stroke-width="1"/>
-  <text x="625" y="152" text-anchor="middle" font-size="10.5" fill="#41663f">只放木料</text>
+  <!-- ===== 卡片 3：用完挂回 ===== -->
+  <rect x="386" y="56" width="148" height="146" rx="12" fill="#faf3e8" stroke="#e0cdb4" stroke-width="1.5"/>
+  <circle cx="386" cy="56" r="15" fill="#a9784f"/>
+  <text x="386" y="61.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+  <text x="460" y="88" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7a5636">用完挂回</text>
+  <!-- 工具从右飞回挂钩 -->
+  <rect x="404" y="104" width="30" height="12" rx="4" fill="#e8e0d2" stroke="#cbbfa4" stroke-width="1.2"/>
+  <path d="M 496 112 C 480 118 470 124 452 128" stroke="#41663f" stroke-width="2" fill="none" marker-end="url(#arr2)"/>
+  <rect x="498" y="104" width="30" height="12" rx="4" fill="#6d9e6a" stroke="#41663f" stroke-width="1.2"/>
+  <g stroke="#8a7358" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M 404 126 h 10 q 5 0 5 5"/>
+    <path d="M 404 148 h 10 q 5 0 5 5"/>
+  </g>
+  <rect x="420" y="124" width="30" height="12" rx="4" fill="#6d9e6a" stroke="#41663f" stroke-width="1.2"/>
+  <rect x="420" y="146" width="30" height="12" rx="4" fill="#e8e0d2" stroke="#cbbfa4" stroke-width="1.2"/>
+  <text x="460" y="188" text-anchor="middle" font-size="11" fill="#8a7358">挂钩不留说明书</text>
 
-  <!-- 底部结论 -->
-  <text x="340" y="225" text-anchor="middle" font-size="13" font-weight="600" fill="#5b4633">说明书不上台面——要用才读，读完放回，台面税只在真正需要那一刻交</text>
+  <!-- 箭头 3 -->
+  <line x1="538" y1="128" x2="568" y2="128" stroke="#a9784f" stroke-width="3" marker-end="url(#arr2)" stroke-linecap="round"/>
+
+  <!-- ===== 卡片 4：台面留活 ===== -->
+  <rect x="572" y="56" width="94" height="146" rx="12" fill="#eff5ea" stroke="#b3d0a8" stroke-width="1.5"/>
+  <circle cx="572" cy="56" r="15" fill="#6d9e6a"/>
+  <text x="572" y="61.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text>
+  <text x="619" y="88" text-anchor="middle" font-size="14" font-weight="700" fill="#41663f">台面留活</text>
+  <!-- 小桌 + 木料 -->
+  <g filter="url(#soft2)">
+    <rect x="586" y="118" width="66" height="10" rx="4" fill="url(#woodTop2)" stroke="#7a5636" stroke-width="1.2"/>
+    <rect x="592" y="128" width="7" height="26" rx="2" fill="#a9784f" stroke="#7a5636" stroke-width="1"/>
+    <rect x="639" y="128" width="7" height="26" rx="2" fill="#a9784f" stroke="#7a5636" stroke-width="1"/>
+    <rect x="596" y="104" width="46" height="12" rx="6" fill="#d9a05b" stroke="#7a5636" stroke-width="1.2"/>
+  </g>
+  <circle cx="619" cy="172" r="9" fill="#6d9e6a"/>
+  <path d="M 614.5 172 l 3 3 l 6 -6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ===== 底部结论 ===== -->
+  <line x1="120" y1="232" x2="560" y2="232" stroke="#e0cdb4" stroke-width="1.5"/>
+  <text x="340" y="258" text-anchor="middle" font-size="13.5" font-weight="600" fill="#4a3628">说明书不上台面——要用才读，读完放回，台面税只在真正需要那一刻交</text>
 </svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" font-family="system-ui, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <title>八仙桌台面：说明书占满与清空对比</title>
+  <desc>左边台面被二十一份说明书占去大半，木料摞在地上；右边拆掉电动工具墙后，台面只放木料，工具挂在门口挂钩上。</desc>
+
+  <!-- 左面板：说明书占满 -->
+  <rect x="20" y="40" width="300" height="240" rx="10" fill="#fdf6ee" stroke="#c9b48a" stroke-width="2"/>
+  <text x="170" y="66" text-anchor="middle" font-size="15" font-weight="600" fill="#7a5b3a">装电动工具墙之后</text>
+
+  <!-- 八仙桌 -->
+  <rect x="55" y="120" width="230" height="16" rx="4" fill="#a9784f" stroke="#7a5b3a" stroke-width="1.5"/>
+  <rect x="70" y="136" width="14" height="60" fill="#a9784f" stroke="#7a5b3a" stroke-width="1.5"/>
+  <rect x="256" y="136" width="14" height="60" fill="#a9784f" stroke="#7a5b3a" stroke-width="1.5"/>
+  <text x="170" y="215" text-anchor="middle" font-size="12" fill="#7a5b3a">八仙桌</text>
+
+  <!-- 说明书块（台面占满） -->
+  <g fill="#e8e0d2" stroke="#b8a888" stroke-width="1">
+    <rect x="62" y="96" width="34" height="24" rx="2" transform="rotate(-4 79 108)"/>
+    <rect x="98" y="94" width="34" height="24" rx="2" transform="rotate(3 115 106)"/>
+    <rect x="134" y="96" width="34" height="24" rx="2" transform="rotate(-2 151 108)"/>
+    <rect x="170" y="94" width="34" height="24" rx="2" transform="rotate(5 187 106)"/>
+    <rect x="206" y="96" width="34" height="24" rx="2" transform="rotate(-3 223 108)"/>
+    <rect x="242" y="95" width="34" height="24" rx="2" transform="rotate(2 259 107)"/>
+    <rect x="80" y="72" width="34" height="24" rx="2" transform="rotate(2 97 84)"/>
+    <rect x="152" y="72" width="34" height="24" rx="2" transform="rotate(-3 169 84)"/>
+    <rect x="216" y="72" width="34" height="24" rx="2" transform="rotate(4 233 84)"/>
+  </g>
+  <text x="170" y="52" text-anchor="middle" font-size="11.5" fill="#b03a2e">说明书摊了二十一份，占台面七分地</text>
+
+  <!-- 地上摞木料 -->
+  <g fill="#c98850" stroke="#7a5b3a" stroke-width="1.2">
+    <rect x="240" y="196" width="70" height="12" rx="2"/>
+    <rect x="244" y="184" width="62" height="12" rx="2"/>
+    <rect x="248" y="172" width="54" height="12" rx="2"/>
+  </g>
+  <text x="275" y="228" text-anchor="middle" font-size="11.5" fill="#b03a2e">木料摞地上</text>
+
+  <!-- 右面板：清空 -->
+  <rect x="360" y="40" width="300" height="240" rx="10" fill="#f2f9f1" stroke="#7da87b" stroke-width="2"/>
+  <text x="510" y="66" text-anchor="middle" font-size="15" font-weight="600" fill="#41663f">拆墙之后</text>
+
+  <!-- 八仙桌 -->
+  <rect x="395" y="120" width="230" height="16" rx="4" fill="#a9784f" stroke="#7a5b3a" stroke-width="1.5"/>
+  <rect x="410" y="136" width="14" height="60" fill="#a9784f" stroke="#7a5b3a" stroke-width="1.5"/>
+  <rect x="596" y="136" width="14" height="60" fill="#a9784f" stroke="#7a5b3a" stroke-width="1.5"/>
+
+  <!-- 台面上只放木料 -->
+  <g fill="#c98850" stroke="#7a5b3a" stroke-width="1.2">
+    <rect x="430" y="104" width="90" height="16" rx="2"/>
+    <rect x="530" y="106" width="70" height="14" rx="2"/>
+  </g>
+  <text x="510" y="96" text-anchor="middle" font-size="11.5" fill="#41663f">台面留给木料</text>
+
+  <!-- 门口挂钩 + 工具 -->
+  <rect x="368" y="76" width="8" height="130" fill="#d8cbb2" stroke="#b8a888" stroke-width="1"/>
+  <text x="372" y="72" text-anchor="middle" font-size="11" fill="#7a5b3a">门</text>
+  <g stroke="#41663f" stroke-width="2" fill="none">
+    <path d="M 372 92 q 10 0 10 10" />
+    <path d="M 372 112 q 10 0 10 10" />
+    <path d="M 372 132 q 10 0 10 10" />
+  </g>
+  <g fill="#7da87b" stroke="#41663f" stroke-width="1">
+    <rect x="380" y="100" width="22" height="10" rx="2"/>
+    <rect x="380" y="120" width="22" height="10" rx="2"/>
+    <rect x="380" y="140" width="22" height="10" rx="2"/>
+  </g>
+  <text x="400" y="172" font-size="11" fill="#41663f">工具挂门口</text>
+
+  <!-- 对比结论 -->
+  <text x="340" y="306" text-anchor="middle" font-size="13" font-weight="600" fill="#5b4633">同一间铺子：左边说明书挤走木料，右边木料回到台面</text>
+</svg>

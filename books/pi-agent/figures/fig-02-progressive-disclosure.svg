@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" font-family="system-ui, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <title>渐进式披露：木牌清单、按需取用、用完挂回</title>
+  <desc>木匠先看门口木牌上的清单，按需从挂钩取下工具，用完挂回去；八仙桌台面全程只留给木料，说明书不占台面。</desc>
+
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#7a5b3a"/>
+    </marker>
+  </defs>
+
+  <!-- 步骤一：看木牌 -->
+  <rect x="20" y="60" width="140" height="110" rx="8" fill="#fdf6ee" stroke="#c9b48a" stroke-width="2"/>
+  <text x="90" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#7a5b3a">一 · 看木牌</text>
+  <rect x="50" y="98" width="80" height="56" rx="3" fill="#fffdf6" stroke="#b8a888" stroke-width="1.5"/>
+  <line x1="60" y1="110" x2="120" y2="110" stroke="#c9b48a" stroke-width="2"/>
+  <line x1="60" y1="122" x2="120" y2="122" stroke="#c9b48a" stroke-width="2"/>
+  <line x1="60" y1="134" x2="100" y2="134" stroke="#c9b48a" stroke-width="2"/>
+  <text x="90" y="185" text-anchor="middle" font-size="11.5" fill="#5b4633">清单写在门口</text>
+
+  <line x1="165" y1="115" x2="205" y2="115" stroke="#7a5b3a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 步骤二：按需取 -->
+  <rect x="210" y="60" width="140" height="110" rx="8" fill="#fdf6ee" stroke="#c9b48a" stroke-width="2"/>
+  <text x="280" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#7a5b3a">二 · 按需取</text>
+  <g stroke="#7a5b3a" stroke-width="2" fill="none">
+    <path d="M 240 100 q 8 0 8 8" />
+    <path d="M 240 118 q 8 0 8 8" />
+    <path d="M 240 136 q 8 0 8 8" />
+  </g>
+  <rect x="248" y="104" width="26" height="10" rx="2" fill="#7da87b" stroke="#41663f" stroke-width="1"/>
+  <rect x="248" y="122" width="26" height="10" rx="2" fill="#e8e0d2" stroke="#b8a888" stroke-width="1"/>
+  <rect x="248" y="140" width="26" height="10" rx="2" fill="#e8e0d2" stroke="#b8a888" stroke-width="1"/>
+  <path d="M 280 108 l 30 -8" stroke="#b03a2e" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="280" y="185" text-anchor="middle" font-size="11.5" fill="#5b4633">要用哪件取哪件</text>
+
+  <line x1="355" y1="115" x2="395" y2="115" stroke="#7a5b3a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 步骤三：用完挂回 -->
+  <rect x="400" y="60" width="140" height="110" rx="8" fill="#fdf6ee" stroke="#c9b48a" stroke-width="2"/>
+  <text x="470" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#7a5b3a">三 · 用完挂回</text>
+  <rect x="430" y="102" width="26" height="10" rx="2" fill="#e8e0d2" stroke="#b8a888" stroke-width="1"/>
+  <path d="M 466 106 l 34 0" stroke="#41663f" stroke-width="2" marker-end="url(#arr)"/>
+  <g stroke="#7a5b3a" stroke-width="2" fill="none">
+    <path d="M 502 100 q 8 0 8 8" />
+  </g>
+  <rect x="500" y="104" width="26" height="10" rx="2" fill="#7da87b" stroke="#41663f" stroke-width="1"/>
+  <text x="470" y="185" text-anchor="middle" font-size="11.5" fill="#5b4633">挂钩不留说明书</text>
+
+  <line x1="545" y1="115" x2="585" y2="115" stroke="#7a5b3a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 步骤四：台面留给木料 -->
+  <rect x="590" y="60" width="70" height="110" rx="8" fill="#f2f9f1" stroke="#7da87b" stroke-width="2"/>
+  <text x="625" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#41663f">台面</text>
+  <rect x="602" y="108" width="46" height="12" rx="2" fill="#c98850" stroke="#7a5b3a" stroke-width="1"/>
+  <rect x="606" y="124" width="38" height="12" rx="2" fill="#c98850" stroke="#7a5b3a" stroke-width="1"/>
+  <text x="625" y="152" text-anchor="middle" font-size="10.5" fill="#41663f">只放木料</text>
+
+  <!-- 底部结论 -->
+  <text x="340" y="225" text-anchor="middle" font-size="13" font-weight="600" fill="#5b4633">说明书不上台面——要用才读，读完放回，台面税只在真正需要那一刻交</text>
+</svg>

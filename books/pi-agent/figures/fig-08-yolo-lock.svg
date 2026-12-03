@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="system-ui, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <title>钥匙挂在门把手上的锁与敞开的门</title>
+  <desc>左边大门挂着一把锁，钥匙就挂在旁边门把手上，人人伸手可开，锁只拦住干活的人；右边铺子门常开，把「不设看门」写进规矩，防线改由看木料、记账目、练手艺承担。</desc>
+
+  <defs>
+    <filter id="soft8" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#7a5636" flood-opacity="0.25"/>
+    </filter>
+    <marker id="arr8" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L8,3.5 L0,7 Z" fill="#6d9e6a"/>
+    </marker>
+  </defs>
+
+  <!-- ===== 左面板：锁与钥匙 ===== -->
+  <rect x="14" y="46" width="320" height="238" rx="14" fill="#faf0e6" stroke="#e0cdb4" stroke-width="1.5"/>
+  <rect x="14" y="46" width="320" height="38" rx="14" fill="#f3e2d2"/>
+  <rect x="14" y="70" width="320" height="14" fill="#f3e2d2"/>
+  <text x="30" y="71" font-size="14.5" font-weight="700" fill="#7a5636">装锁的样子</text>
+  <rect x="198" y="54" width="122" height="22" rx="11" fill="#c05b4d"/>
+  <text x="259" y="69" text-anchor="middle" font-size="11.5" font-weight="600" fill="#fff">安全剧场</text>
+
+  <!-- 门 -->
+  <g filter="url(#soft8)">
+    <rect x="120" y="96" width="100" height="160" rx="4" fill="#a9784f" stroke="#7a5636" stroke-width="2"/>
+    <rect x="131" y="107" width="36" height="62" rx="2" fill="#c98d55" stroke="#7a5636" stroke-width="1.2"/>
+    <rect x="174" y="107" width="36" height="62" rx="2" fill="#c98d55" stroke="#7a5636" stroke-width="1.2"/>
+    <rect x="131" y="176" width="36" height="62" rx="2" fill="#c98d55" stroke="#7a5636" stroke-width="1.2"/>
+    <rect x="174" y="176" width="36" height="62" rx="2" fill="#c98d55" stroke="#7a5636" stroke-width="1.2"/>
+    <!-- 门把手 -->
+    <circle cx="212" cy="176" r="5" fill="#e8d9b8" stroke="#7a5636" stroke-width="1"/>
+  </g>
+  <!-- 锁 -->
+  <g filter="url(#soft8)">
+    <rect x="144" y="150" width="26" height="22" rx="4" fill="#8a8a8a" stroke="#5a5a5a" stroke-width="1.5"/>
+    <path d="M 149 150 v -6 a 8 8 0 0 1 16 0 v 6" stroke="#5a5a5a" stroke-width="2.5" fill="none"/>
+    <circle cx="157" cy="160" r="2.5" fill="#4a4a4a"/>
+  </g>
+  <!-- 钥匙挂在门把手 -->
+  <g filter="url(#soft8)">
+    <circle cx="224" cy="186" r="4" fill="none" stroke="#c9a25b" stroke-width="2"/>
+    <line x1="224" y1="190" x2="224" y2="206" stroke="#c9a25b" stroke-width="2.5"/>
+    <line x1="224" y1="200" x2="230" y2="200" stroke="#c9a25b" stroke-width="2"/>
+    <line x1="224" y1="206" x2="229" y2="206" stroke="#c9a25b" stroke-width="2"/>
+    <path d="M 217 180 q -3 -6 2 -10" stroke="#c9a25b" stroke-width="1.5" fill="none"/>
+  </g>
+  <circle cx="244" cy="196" r="3.5" fill="#c05b4d"/>
+  <text x="252" y="200" font-size="11.5" font-weight="600" fill="#c05b4d">钥匙伸手可及</text>
+
+  <!-- 排队等着报单子的木匠 -->
+  <circle cx="52" cy="216" r="14" fill="#f3d9b8" stroke="#c9a878" stroke-width="1.2"/>
+  <circle cx="84" cy="222" r="13" fill="#e8c9a0" stroke="#c9a878" stroke-width="1.2"/>
+  <text x="68" y="254" text-anchor="middle" font-size="11" fill="#c05b4d">一天报几百声</text>
+
+  <!-- ===== 右面板：门常开 ===== -->
+  <rect x="346" y="46" width="320" height="238" rx="14" fill="#eff5ea" stroke="#b3d0a8" stroke-width="1.5"/>
+  <rect x="346" y="46" width="320" height="38" rx="14" fill="#ddebd4"/>
+  <rect x="346" y="70" width="320" height="14" fill="#ddebd4"/>
+  <text x="362" y="71" font-size="14.5" font-weight="700" fill="#41663f">干脆门常开</text>
+  <rect x="500" y="54" width="150" height="22" rx="11" fill="#6d9e6a"/>
+  <text x="575" y="69" text-anchor="middle" font-size="11.5" font-weight="600" fill="#fff">防线挪到真地方</text>
+
+  <!-- 敞开的门（半掩） -->
+  <g filter="url(#soft8)">
+    <path d="M 470 96 L 560 96 L 560 256 L 470 256 Z" fill="#2e2418" opacity="0.12"/>
+    <path d="M 470 96 L 530 106 L 530 246 L 470 256 Z" fill="#a9784f" stroke="#7a5636" stroke-width="2"/>
+    <circle cx="522" cy="180" r="4" fill="#e8d9b8" stroke="#7a5636" stroke-width="1"/>
+  </g>
+  <text x="500" y="280" text-anchor="middle" font-size="11.5" font-weight="600" fill="#41663f">不设看门，规矩写明</text>
+
+  <!-- 三样真防线 -->
+  <g font-size="11" fill="#4a3628">
+    <rect x="366" y="106" width="92" height="30" rx="6" fill="#fffdf6" stroke="#b3d0a8" stroke-width="1.5"/>
+    <text x="374" y="126">① 木料看好</text>
+    <rect x="366" y="144" width="92" height="30" rx="6" fill="#fffdf6" stroke="#b3d0a8" stroke-width="1.5"/>
+    <text x="374" y="164">② 账目记清</text>
+    <rect x="366" y="182" width="92" height="30" rx="6" fill="#fffdf6" stroke="#b3d0a8" stroke-width="1.5"/>
+    <text x="374" y="202">③ 手艺过硬</text>
+  </g>
+  <path d="M 458 121 q 10 0 12 6" stroke="#6d9e6a" stroke-width="1.5" fill="none" marker-end="url(#arr8)"/>
+
+  <!-- 底部结论 -->
+  <line x1="120" y1="300" x2="560" y2="300" stroke="#e0cdb4" stroke-width="1.5"/>
+  <text x="340" y="322" text-anchor="middle" font-size="13.5" font-weight="600" fill="#4a3628">锁可以没有，墙不能不砌</text>
+</svg>

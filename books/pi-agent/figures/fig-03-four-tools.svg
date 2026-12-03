@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="system-ui, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <title>四把工具与第五把的空挂钩</title>
+  <desc>墙上四个挂钩挂着尺、锯、刨、锤四把工具，分别对应量、断、刨、钉四个动作；右边第五个挂钩空着，挂着「不置办」的牌子，落满灰。</desc>
+
+  <defs>
+    <linearGradient id="wt3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dba668"/>
+      <stop offset="1" stop-color="#c98d55"/>
+    </linearGradient>
+    <filter id="soft3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#7a5636" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- 墙 -->
+  <rect x="14" y="46" width="652" height="238" rx="14" fill="#faf3e8" stroke="#e0cdb4" stroke-width="1.5"/>
+  <!-- 横杆 -->
+  <rect x="40" y="78" width="600" height="14" rx="7" fill="url(#wt3)" stroke="#7a5636" stroke-width="1.5" filter="url(#soft3)"/>
+  <line x1="60" y1="85" x2="620" y2="85" stroke="#a9784f" stroke-width="1" opacity="0.5"/>
+
+  <!-- ===== 尺（量） ===== -->
+  <g filter="url(#soft3)">
+    <circle cx="110" cy="92" r="4" fill="#7a5636"/>
+    <rect x="92" y="98" width="36" height="96" rx="4" fill="#e8d9b8" stroke="#7a5636" stroke-width="1.5"/>
+    <circle cx="110" cy="106" r="3.5" fill="#faf3e8" stroke="#7a5636" stroke-width="1"/>
+    <g stroke="#a9784f" stroke-width="1.5">
+      <line x1="96" y1="118" x2="110" y2="118"/>
+      <line x1="96" y1="130" x2="114" y2="130"/>
+      <line x1="96" y1="142" x2="110" y2="142"/>
+      <line x1="96" y1="154" x2="114" y2="154"/>
+      <line x1="96" y1="166" x2="110" y2="166"/>
+      <line x1="96" y1="178" x2="114" y2="178"/>
+    </g>
+  </g>
+  <text x="110" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#7a5636">尺</text>
+  <text x="110" y="242" text-anchor="middle" font-size="12" fill="#8a7358">量 · read</text>
+
+  <!-- ===== 锯（断） ===== -->
+  <g filter="url(#soft3)">
+    <circle cx="238" cy="92" r="4" fill="#7a5636"/>
+    <rect x="216" y="98" width="18" height="34" rx="6" fill="#a9784f" stroke="#7a5636" stroke-width="1.5"/>
+    <rect x="216" y="130" width="58" height="14" rx="2" fill="#e8e8e8" stroke="#9a9a9a" stroke-width="1.2"/>
+    <path d="M 220 144 l 5 6 l 5 -6 l 5 6 l 5 -6 l 5 6 l 5 -6 l 5 6 l 5 -6 l 5 6 l 5 -6" stroke="#9a9a9a" stroke-width="1.5" fill="none"/>
+  </g>
+  <text x="238" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#7a5636">锯</text>
+  <text x="238" y="242" text-anchor="middle" font-size="12" fill="#8a7358">断 · write</text>
+
+  <!-- ===== 刨（修） ===== -->
+  <g filter="url(#soft3)">
+    <circle cx="366" cy="92" r="4" fill="#7a5636"/>
+    <rect x="334" y="120" width="64" height="26" rx="8" fill="#c98d55" stroke="#7a5636" stroke-width="1.5"/>
+    <rect x="342" y="108" width="14" height="16" rx="5" fill="#7a5636"/>
+    <rect x="376" y="108" width="14" height="16" rx="5" fill="#7a5636"/>
+    <rect x="358" y="140" width="16" height="8" rx="2" fill="#c9c9c9" stroke="#8a8a8a" stroke-width="1"/>
+    <path d="M 346 150 q 6 8 0 14" stroke="#d9a05b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="366" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#7a5636">刨</text>
+  <text x="366" y="242" text-anchor="middle" font-size="12" fill="#8a7358">刨 · edit</text>
+
+  <!-- ===== 锤（敲也撬） ===== -->
+  <g filter="url(#soft3)">
+    <circle cx="494" cy="92" r="4" fill="#7a5636"/>
+    <rect x="486" y="98" width="12" height="66" rx="4" fill="#c98d55" stroke="#7a5636" stroke-width="1.5"/>
+    <rect x="470" y="98" width="44" height="20" rx="6" fill="#8a8a8a" stroke="#5a5a5a" stroke-width="1.5"/>
+    <rect x="466" y="102" width="10" height="12" rx="3" fill="#5a5a5a"/>
+  </g>
+  <text x="494" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#7a5636">锤</text>
+  <text x="494" y="242" text-anchor="middle" font-size="12" fill="#8a7358">敲 · bash</text>
+
+  <!-- ===== 第五把：空挂钩 ===== -->
+  <g>
+    <circle cx="606" cy="92" r="4" fill="#b8a888"/>
+    <rect x="576" y="100" width="60" height="64" rx="8" fill="none" stroke="#b8a888" stroke-width="2" stroke-dasharray="5 4"/>
+    <!-- 灰尘点 -->
+    <g fill="#c9bfa4" opacity="0.8">
+      <circle cx="588" cy="108" r="1.6"/>
+      <circle cx="600" cy="103" r="1.3"/>
+      <circle cx="612" cy="110" r="1.6"/>
+      <circle cx="622" cy="105" r="1.3"/>
+      <circle cx="594" cy="116" r="1.2"/>
+      <circle cx="618" cy="118" r="1.2"/>
+    </g>
+    <!-- 蜘蛛网 -->
+    <path d="M 580 100 q 12 4 18 14 M 580 100 q 16 2 24 8" stroke="#d8cbb2" stroke-width="1" fill="none"/>
+    <text x="606" y="136" text-anchor="middle" font-size="10.5" fill="#b8a888">第五把？</text>
+  </g>
+  <text x="606" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#b8a888">空着</text>
+  <text x="606" y="242" text-anchor="middle" font-size="12" fill="#b8a888">不置办</text>
+
+  <!-- 底部结论 -->
+  <line x1="120" y1="266" x2="560" y2="266" stroke="#e0cdb4" stroke-width="1.5"/>
+  <text x="340" y="292" text-anchor="middle" font-size="13.5" font-weight="600" fill="#4a3628">动作只有量、断、刨、钉四个——工具墙再宽，宽不过这四个动作</text>
+</svg>
